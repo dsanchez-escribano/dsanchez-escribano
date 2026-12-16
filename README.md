@@ -54,7 +54,7 @@
 ### `$ git log --stats`
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=dsanchez-escribano&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0b0b0c&title_color=ededed&text_color=9a9aa1&icon_color=4ade80&locale=es" height="165" alt="Estadísticas de GitHub de Diego">
+  <img src="https://github-readme-stats.vercel.app/api?username=dsanchez-escribano&show_icons=true&hide_border=true&bg_color=0b0b0c&title_color=ededed&text_color=9a9aa1&icon_color=4ade80&locale=es" height="165" alt="Estadísticas de GitHub de Diego">
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=dsanchez-escribano&layout=compact&langs_count=6&hide_border=true&bg_color=0b0b0c&title_color=ededed&text_color=9a9aa1&locale=es" height="165" alt="Lenguajes más usados por Diego">
 </p>
 
