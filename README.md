@@ -51,10 +51,9 @@
   <img src="https://skillicons.dev/icons?i=java,spring,react,redux,ts,js,python,nodejs,express,postgres,mysql,mongodb,docker,gcp,aws,git&theme=dark&perline=8" alt="Java, Spring, React, Redux, TypeScript, JavaScript, Python, Node.js, Express, PostgreSQL, MySQL, MongoDB, Docker, Google Cloud, AWS, Git">
 </p>
 
-### `$ git log --stats`
+### `$ git log --langs`
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=dsanchez-escribano&show_icons=true&hide_border=true&bg_color=0b0b0c&title_color=ededed&text_color=9a9aa1&icon_color=4ade80&locale=es" height="165" alt="Estadísticas de GitHub de Diego">
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=dsanchez-escribano&layout=compact&langs_count=6&hide_border=true&bg_color=0b0b0c&title_color=ededed&text_color=9a9aa1&locale=es" height="165" alt="Lenguajes más usados por Diego">
 </p>
 
